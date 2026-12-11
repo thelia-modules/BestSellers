@@ -41,8 +41,8 @@ class HookManager extends BaseHook
     public static function getSubscribedHooks(): array
     {
         return [
-            'main.top-menu-tools' => [
-                ['type' => 'back', 'method' => 'onMainTopMenuTools'],
+            'main.top-menu-reports' => [
+                ['type' => 'back', 'method' => 'onMainTopMenuReports'],
             ],
             'product-edit.bottom' => [
                 ['type' => 'back', 'method' => 'onProductEditBottom'],
@@ -59,7 +59,7 @@ class HookManager extends BaseHook
         ];
     }
 
-    public function onMainTopMenuTools(HookRenderBlockEvent $event): void
+    public function onMainTopMenuReports(HookRenderBlockEvent $event): void
     {
         $event->add(
             [
