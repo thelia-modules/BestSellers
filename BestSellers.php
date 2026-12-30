@@ -61,7 +61,7 @@ class BestSellers extends BaseModule
 
     const DATE_RANGE = 2;
 
-    public function postActivation(ConnectionInterface $con = null): void
+    public function postActivation(?ConnectionInterface $con = null): void
     {
         self::setConfigValue('order_types', '2,3,4');
     }
