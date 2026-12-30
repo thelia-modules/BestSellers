@@ -35,7 +35,7 @@ class BestSellersEvent extends ActionEvent
      * @param $startDate
      * @param $endDate
      */
-    public function __construct(\DateTime $startDate = null, \DateTime $endDate = null)
+    public function __construct(?\DateTime $startDate = null, ?\DateTime $endDate = null)
     {
         $this->startDate = null === $startDate ? new \DateTime("1970-01-01") : $startDate;
         $this->endDate = null === $endDate ? new \DateTime() : $endDate;
